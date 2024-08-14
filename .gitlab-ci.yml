@@ -34,4 +34,4 @@ unit-test-job:   # This job runs in the test stage.
     - bash test.sh
   only:
     - merge_requests
-
+    - main
