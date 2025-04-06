@@ -1,6 +1,6 @@
 #!/bin/sh
 
-IMAGE_NAME="golang:1.22.2-bookworm"
+IMAGE_NAME="golang:1.23.2-bookworm"
 for s in `ls *_test.go`
 do
     echo "-- ${s} --"
