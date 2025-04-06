@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-func EchoZeroValues() {
+func ZeroMain() {
 	var i int
 	var f float64
 	var b bool
@@ -11,5 +11,5 @@ func EchoZeroValues() {
 }
 
 func main() {
-	EchoZeroValues()
+	ZeroMain()
 }

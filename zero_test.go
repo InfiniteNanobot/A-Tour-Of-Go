@@ -1,7 +1,7 @@
 package main
 
-func ExampleEchoZeroValues() {
-	EchoZeroValues()
+func ExampleZeroMain() {
+	ZeroMain()
 	// Output
 	// 0 0 false ""
 }
