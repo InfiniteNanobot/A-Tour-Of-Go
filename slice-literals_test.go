@@ -1,6 +1,6 @@
 package main
 
-func ExampleMain() {
+func Example() {
     main()
     // Output:
     // [2 3 5 7 11 13]

@@ -1,6 +1,6 @@
 package main
 
-func ExampleMain() {
+func Example() {
     s := []int{2, 3, 5, 7, 11, 13}
     printSlice(s)
     // Output:
