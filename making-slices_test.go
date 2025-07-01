@@ -1,6 +1,6 @@
 package main
 
-func ExampleMain() {
+func Example() {
     a := make([]int, 5)
     printSlice("a", a)
 
