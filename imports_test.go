@@ -1,6 +1,6 @@
 package main
 
-func ExampleMain() {
+func Example() {
     main()
     // Output:
     // Now you have 2.6457513110645907 problems.

@@ -1,7 +1,7 @@
 package main
 
-func ExampleMain() {
-    main()
-    // Output:
-    // 0 0 false ""
+func ExampleZeroMain() {
+	ZeroMain()
+	// Output
+	// 0 0 false ""
 }

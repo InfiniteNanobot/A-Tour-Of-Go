@@ -1,6 +1,6 @@
 package main
 
-func ExampleMain() {
+func Example() {
     var i I = T{"hello world"}
     i.M()
     // Output:
