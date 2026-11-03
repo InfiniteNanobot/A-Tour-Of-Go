@@ -1,21 +1,26 @@
-# A-Tour-Of-Go
+# A Tour of Go
 
-All the sample code in "A Tour of Go" can be found in this repository.
+This repository contains the sample code and exercises from [A Tour of Go](https://go.dev/tour/), together with tests for the examples.
 
-There is also test code.
+## Requirements
 
-## Description
+- Go 1.23.2 or later (the module declares Go 1.23.2)
+- Docker, if you want to run the tests in the provided Go 1.24.2 container instead
 
-"A Tour of Go" practice code repository.
+## Run the tests
 
-## Requirement
+To run the tests locally:
 
-## Usage
+```sh
+make test
+```
 
-## Install
+This runs each test file together with its corresponding example file. You can also run the test script directly with `bash test.sh`.
 
-## Contribution
+To run the tests in Docker, run:
 
-## Licence
+```sh
+bash run.sh
+```
 
-## Author
+The Docker script uses the `golang:1.24.2-bookworm` image and requires Docker to be installed and running.
