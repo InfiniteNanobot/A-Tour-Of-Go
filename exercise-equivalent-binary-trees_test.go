@@ -39,4 +39,24 @@ func TestSame(t *testing.T) {
     if ret == true {
       t.Errorf("test2 : Unexpected return value: %v", ret)
     }
+
+    treeWithSharedPrefix := &tree.Tree{
+        Value: 2,
+        Left:  &tree.Tree{Value: 1},
+        Right: &tree.Tree{Value: 3},
+    }
+    treeWithDifferentLaterValue := &tree.Tree{
+        Value: 2,
+        Left:  &tree.Tree{Value: 1},
+        Right: &tree.Tree{Value: 4},
+    }
+    if Same(treeWithSharedPrefix, treeWithDifferentLaterValue) {
+        t.Error("trees with a shared prefix and different later values should not be the same")
+    }
+
+    shorterTree := &tree.Tree{Value: 1}
+    longerTree := &tree.Tree{Value: 1, Right: &tree.Tree{Value: 2}}
+    if Same(shorterTree, longerTree) {
+        t.Error("trees with different numbers of values should not be the same")
+    }
 }

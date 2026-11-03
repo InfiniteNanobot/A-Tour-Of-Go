@@ -31,18 +31,17 @@ func Same(t1, t2 *tree.Tree) bool {
         close(ch2)
     }()
 
-    for {
-        v1, close1 := <- ch1
-        v2, close2 := <- ch2
-        if v1 != v2 {
-            return false
-        }
-        if !close1 && !close2 {
-            return true
-        }
-    }
-
-    return false
+	same := true
+	for {
+		v1, ok1 := <-ch1
+		v2, ok2 := <-ch2
+		if !ok1 && !ok2 {
+			return same
+		}
+		if ok1 != ok2 || (ok1 && v1 != v2) {
+			same = false
+		}
+	}
 }
 
 func main() {
